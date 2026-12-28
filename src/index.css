@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b1014;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+}
+
+.font-editorial {
+  font-family: "Noto Serif SC", "Cormorant Garamond", Georgia, serif;
+}
+
+.font-latin-serif {
+  font-family: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+}
+
+/* Custom sleek range scrubber without browser default chrome */
+input[type="range"].film-scrubber {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].film-scrubber::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 9999px;
+}
+
+input[type="range"].film-scrubber::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #f5efe2;
+  border: 2px solid #2b7a68;
+  margin-top: -5px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+  transition: transform 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].film-scrubber:hover::-webkit-slider-thumb {
+  transform: scale(1.18);
+}
+
+input[type="range"].film-scrubber::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background: #f5efe2;
+  border: 2px solid #2b7a68;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}

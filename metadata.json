@@ -1,0 +1,8 @@
+{
+  "name": "青岚琉璃 · 渔港版",
+  "description": "东方喀斯特山水与云海瀑布一镜到底 3D 实时短片，山水封存于水晶玻璃生态球。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
